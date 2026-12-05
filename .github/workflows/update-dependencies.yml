@@ -1,9 +1,3 @@
-# Repositório: Yagasaki7K/script-update
-# Arquivo: .github/workflows/update-dependencies.yml
-# Workflow reutilizável: atualiza as dependências do projeto que o chama
-# e commita o resultado como "Update: Modules [AUTO]".
-# Usa bun (só cria bun.lock, nunca package-lock.json).
-
 name: Update Dependencies
 
 on:
